@@ -1,0 +1,110 @@
+{
+  "updated": "2027-01-02T09:21:17.136Z",
+  "count": 10497,
+  "movies": 6999,
+  "shows": 3498,
+  "chunks": 61,
+  "providers": [
+    {
+      "name": "Netflix",
+      "count": 2091
+    },
+    {
+      "name": "Netflix Standard with Ads",
+      "count": 2047
+    },
+    {
+      "name": "Amazon Prime Video",
+      "count": 1499
+    },
+    {
+      "name": "Amazon Prime Video with Ads",
+      "count": 1487
+    },
+    {
+      "name": "Disney Plus",
+      "count": 1339
+    },
+    {
+      "name": "Crunchyroll",
+      "count": 828
+    },
+    {
+      "name": "Crunchyroll Amazon Channel",
+      "count": 795
+    },
+    {
+      "name": "Joyn",
+      "count": 761
+    },
+    {
+      "name": "HBO Max Amazon Channel",
+      "count": 622
+    },
+    {
+      "name": "HBO Max",
+      "count": 621
+    },
+    {
+      "name": "Wow Fiction Amazon Channel",
+      "count": 596
+    },
+    {
+      "name": "Magenta TV+",
+      "count": 586
+    },
+    {
+      "name": "Paramount+ Amazon Channel",
+      "count": 465
+    },
+    {
+      "name": "Paramount Plus",
+      "count": 454
+    },
+    {
+      "name": "Rakuten Viki",
+      "count": 453
+    },
+    {
+      "name": "WOW",
+      "count": 440
+    },
+    {
+      "name": "Sky Go",
+      "count": 398
+    },
+    {
+      "name": "RTL+ Max Amazon Channel",
+      "count": 398
+    },
+    {
+      "name": "Rakuten TV",
+      "count": 364
+    },
+    {
+      "name": "Amazon Prime Video Free with Ads",
+      "count": 360
+    },
+    {
+      "name": "Amazon MX Player",
+      "count": 359
+    },
+    {
+      "name": "Netzkino",
+      "count": 346
+    },
+    {
+      "name": "Joyn Plus",
+      "count": 344
+    },
+    {
+      "name": "RTL+",
+      "count": 343
+    },
+    {
+      "name": "Plex",
+      "count": 324
+    }
+  ],
+  "source": "TMDB"
+}
